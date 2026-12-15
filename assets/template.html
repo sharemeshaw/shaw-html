@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+{{FONT_LINK}}
+<style>
+{{FONT_FACE}}
+:root{
+  --accent:{{ACCENT}};          /* 点缀色：默认珊瑚红 #E86D5C */
+  --accent-ink:{{ACCENT_INK}};  /* 小号点缀（序号、小横线）用色；浅色点缀时自动换成深色 */
+  --t1:{{TINT1}}; --t2:{{TINT2}}; --t3:{{TINT3}};  /* 点缀色由浅到深的三档浅色，供插画使用 */
+  --hl:{{HL}};                  /* 荧光笔样式的划线色 */
+  --navy:#28486E; --coral:#E86D5C; --mist:#BBD8E8;
+  --bg:#fafaf7; --ink:#16171a; --sub:#55585f; --mute:#9a9ca3; --line:#e6e5df;
+  --sans:"Shaw Sans","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Shaw Serif","Noto Serif SC","Noto Serif CJK SC","Source Han Serif SC","Songti SC","SimSun",serif;
+}
+html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
+
+/* 淡方格：按屏幕实际像素绘制，线条始终清晰均匀；中间完整，外圈淡出 */
+.grid{position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:linear-gradient(rgba(22,23,26,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(22,23,26,.07) 1px,transparent 1px);
+  -webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 45%,transparent 100%);
+  mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 45%,transparent 100%)}
+
+.stage{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center;z-index:1;
+  color:var(--ink);font-family:var(--sans);font-variant-numeric:tabular-nums;
+  display:grid;grid-template-columns:820px 720px;column-gap:80px;justify-content:center;align-content:center}
+
+/* ---------- 左：文字 ---------- */
+.text{display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.kicker{font-weight:700;font-size:16px;letter-spacing:.28em;color:var(--mute);margin-bottom:30px;display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:28px;height:2px;background:var(--accent-ink)}
+h1{margin:0 0 70px;font-weight:900;font-size:{{H1_SIZE}}px;line-height:1.12;letter-spacing:-.01em;white-space:{{H1_WRAP}};font-feature-settings:"halt"}
+h1 .lat{letter-spacing:-.02em;margin:0 .07em}
+h1 .u{position:relative;display:inline-block;z-index:0}
+h1 .u::after{content:"";position:absolute;left:2px;right:0;bottom:-8px;height:12px;background:var(--accent);z-index:-1}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:72px 1fr;align-items:baseline;padding:26px 0}
+li > b{font-weight:700;font-size:24px;color:var(--accent-ink)}
+li > span{font-size:42px;font-weight:500;line-height:1.3;letter-spacing:.005em}
+li em{font-style:normal;font-weight:900}
+
+/* 三级标题：只在用户明确要求时出现 */
+.has-h3 h1{margin-bottom:48px}
+.has-h3 li{padding:20px 0}
+.has-h3 li > span{font-size:38px}
+.h3{grid-column:2;margin-top:10px}
+.h3 > div{font-size:25px;line-height:40px;color:var(--sub);font-weight:500}
+.h3 > div::before{content:"";display:inline-block;width:14px;height:2px;background:var(--accent);opacity:.8;margin:0 12px 7px 0}
+
+/* ---------- 样式：serif 宋体细线 ---------- */
+.s-serif h1{font-family:var(--serif)}
+.s-serif h1 .u::after{bottom:-6px;height:5px}
+/* ---------- 样式：marker 荧光笔 ---------- */
+.s-marker h1 .u::after{left:-6px;right:-6px;bottom:14px;height:38%;background:var(--hl)}
+.s-marker li em{background:linear-gradient(transparent 62%,var(--hl) 62%)}
+/* ---------- 样式：dot 细线方点 ---------- */
+.s-dot h1 .u::after{bottom:-10px;height:4px}
+.s-dot h1::after{content:"";display:inline-block;width:18px;height:18px;background:var(--accent);margin-left:6px;vertical-align:baseline}
+.s-dot li > b{font-weight:500;letter-spacing:.04em}
+
+/* ---------- 右：插画（无框、无色块，直接落在页面上） ---------- */
+.art{position:relative;width:720px;height:740px;margin:0;align-self:center;z-index:2}
+.art > svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.art > svg text{font-family:var(--sans)}
+.art > img{position:absolute;left:{{IMG_LEFT}};bottom:{{IMG_BOTTOM}}px;width:{{IMG_W}}px;height:{{IMG_H}}px;transform:translateX(-50%);mix-blend-mode:multiply}
+
+/* 插画可用的颜色类：随点缀色自动变化 */
+.fa{fill:var(--accent)} .sa{stroke:var(--accent)} .f1{fill:var(--t1)} .f2{fill:var(--t2)} .f3{fill:var(--t3)}
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<div class="stage {{STAGE_CLASS}}">
+  <section class="text">
+    <div class="kicker">{{KICKER}}</div>
+    <h1>{{H1}}</h1>
+    <ol>
+{{ITEMS}}
+    </ol>
+  </section>
+  <figure class="art">
+{{ART}}
+  </figure>
+</div>
+<script>
+function fit(){
+  var s=Math.min(innerWidth/1920,innerHeight/1080);
+  document.querySelector('.stage').style.transform='translate(-50%,-50%) scale('+s+')';
+  var c=Math.max(8,Math.round(60*s)),g=document.querySelector('.grid');
+  g.style.backgroundSize=c+'px '+c+'px';
+  g.style.backgroundPosition=(Math.round(innerWidth/2)%c)+'px '+(Math.round(innerHeight/2)%c)+'px';
+}
+addEventListener('resize',fit);fit();
+</script>
+</body>
+</html>

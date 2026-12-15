@@ -1,0 +1,5 @@
+# shaw-html 生成脚本的可选依赖（不装也能运行）
+fonttools>=4.40   # 把思源字体子集嵌入 HTML
+brotli            # 让嵌入字体更小（woff2）
+pillow            # 读取插画尺寸
+playwright        # 生成预览截图（还需执行：playwright install chromium）

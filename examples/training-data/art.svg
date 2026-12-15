@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 740" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans SC,Noto Sans CJK SC,sans-serif">
+  <!-- raw materials -->
+  <g stroke="#16171a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="#fff">
+    <g transform="translate(70 40)"><rect width="104" height="88" rx="10"/><line x1="0" y1="22" x2="104" y2="22"/><circle cx="14" cy="11" r="3" fill="#16171a"/><circle cx="26" cy="11" r="3" fill="#16171a"/><path d="M18 42 H86 M18 58 H70" stroke-width="2"/></g>
+    <g transform="translate(194 30)"><path d="M0 8 Q26 0 52 10 Q78 0 104 8 V98 Q78 88 52 98 Q26 88 0 98Z"/><line x1="52" y1="10" x2="52" y2="98"/></g>
+    <g transform="translate(318 40)"><rect width="104" height="88" rx="10"/><path d="M34 30 L18 44 L34 58 M70 30 L86 44 L70 58 M58 24 L46 64" fill="none"/></g>
+    <g transform="translate(442 30)"><rect width="104" height="98" rx="10"/><text x="52" y="66" text-anchor="middle" font-size="44" font-family="Georgia,serif" font-style="italic" fill="#16171a" stroke="none">∑x</text></g>
+    <g transform="translate(566 40)"><rect width="88" height="88" rx="10" fill="#f3f2ee"/><path d="M20 28 L68 60 M68 28 L20 60" stroke="#9a9ca3" stroke-width="3"/></g>
+  </g>
+  <g font-size="18" fill="#55585f" text-anchor="middle">
+    <text x="122" y="158">网页</text><text x="246" y="158">书籍</text><text x="370" y="158">代码</text><text x="494" y="158">公式</text><text x="610" y="158" fill="#9a9ca3">错误·重复</text>
+  </g>
+  <!-- arrows into funnel -->
+  <g stroke="#9a9ca3" stroke-width="2" stroke-dasharray="4 6" fill="none" stroke-linecap="round">
+    <path d="M122 172 L230 228"/><path d="M246 172 L290 228"/><path d="M370 172 L370 228"/><path d="M494 172 L450 228"/><path d="M610 172 L520 228"/>
+  </g>
+  <!-- funnel with three filters -->
+  <g stroke="#16171a" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M150 236 H590 L470 470 H270 Z" fill="#fff"/>
+    <path d="M190 314 H550" fill="none"/><path d="M230 392 H510" fill="none"/>
+    <path d="M150 236 H590 L550 314 H190 Z" class="f1"/>
+    <path d="M190 314 H550 L510 392 H230 Z" class="f2"/>
+    <path d="M230 392 H510 L470 470 H270 Z" class="f3"/>
+    <rect x="336" y="470" width="68" height="44" fill="#fff"/>
+  </g>
+  <g font-size="24" font-weight="700" fill="#16171a" text-anchor="middle" letter-spacing="6">
+    <text x="370" y="284">筛选</text><text x="370" y="362">清洗</text><text x="370" y="440">去重</text>
+  </g>
+  <!-- rejected bits flying to bin -->
+  <g transform="translate(588 560)" stroke="#16171a" stroke-width="2.5" stroke-linejoin="round" fill="#fff">
+    <path d="M-44 -30 H44 L36 60 H-36 Z"/><line x1="-52" y1="-30" x2="52" y2="-30"/><path d="M-14 -30 V-42 H14 V-30"/>
+    <path d="M-16 -8 V40 M0 -8 V40 M16 -8 V40" stroke-width="2"/>
+  </g>
+  <path d="M520 380 Q600 410 590 500" fill="none" stroke="#9a9ca3" stroke-width="2" stroke-dasharray="4 6"/>
+  <text x="588" y="650" text-anchor="middle" font-size="17" fill="#9a9ca3">有害 · 偏见</text>
+  <!-- clean textbook -->
+  <path d="M370 514 V548" class="sa" stroke-width="3"/><path d="M360 538 L370 552 L380 538" fill="none" class="sa" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="translate(268 566)" stroke="#16171a" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M0 10 Q51 -4 102 12 Q153 -4 204 10 V120 Q153 106 102 122 Q51 106 0 120Z" class="fa"/>
+    <line x1="102" y1="12" x2="102" y2="122"/>
+    <path d="M22 40 H80 M22 60 H80 M22 80 H64 M124 40 H182 M124 60 H182 M124 80 H166" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g class="fa"><path d="M494 590 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/><path d="M232 610 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/></g>
+  <text x="370" y="720" text-anchor="middle" font-size="20" font-weight="700" fill="#16171a" letter-spacing="2">准确、丰富的教材</text>
+</svg>

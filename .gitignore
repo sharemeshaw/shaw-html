@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+outputs/
+*.skill
+# 字体文件体积大且有各自的授权，默认不提交
+assets/fonts/*.otf
+assets/fonts/*.ttf
+assets/fonts/*.ttc
+assets/fonts/*.otc

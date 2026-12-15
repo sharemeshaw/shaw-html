@@ -1,0 +1,3 @@
+interface:
+  display_name: "Shaw 单屏演讲页"
+  short_description: "把演讲文案提炼成 16:9 单屏 HTML：左边标题，右边观点插画"

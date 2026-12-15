@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 740" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans SC,Noto Sans CJK SC,sans-serif">
+  <!-- question -->
+  <g transform="translate(200 40)">
+    <rect width="320" height="76" rx="38" fill="#fff" stroke="#16171a" stroke-width="2.5"/>
+    <circle cx="40" cy="38" r="22" fill="#16171a"/><text x="40" y="47" text-anchor="middle" font-size="24" font-weight="900" fill="#fff">?</text>
+    <text x="182" y="48" text-anchor="middle" font-size="26" font-weight="700" fill="#16171a">同一个问题</text>
+  </g>
+  <path d="M360 120 V150" stroke="#16171a" stroke-width="2.5"/>
+  <path d="M170 150 H550" stroke="#16171a" stroke-width="2.5" fill="none"/>
+  <g stroke="#16171a" stroke-width="2.5"><path d="M170 150 V176"/><path d="M360 150 V176"/><path d="M550 150 V176"/></g>
+  <!-- three answers -->
+  <g stroke="#16171a" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="90" y="180" width="160" height="200" rx="14" class="fa"/>
+    <rect x="280" y="180" width="160" height="200" rx="14" fill="#fff"/>
+    <rect x="470" y="180" width="160" height="200" rx="14" fill="#f3f2ee" stroke="#9a9ca3"/>
+  </g>
+  <g font-family="Inter Tight,Arial,sans-serif" font-weight="800" font-size="20" fill="#16171a">
+    <text x="112" y="218">A</text><text x="302" y="218">B</text><text x="492" y="218" fill="#9a9ca3">C</text>
+  </g>
+  <g stroke-width="5" stroke-linecap="round">
+    <path d="M112 248 H226 M112 270 H214 M112 292 H226 M112 314 H190" stroke="#16171a" opacity=".75"/>
+    <path d="M302 248 H416 M302 270 H392 M302 292 H404" stroke="#16171a" opacity=".45"/>
+    <path d="M492 248 H606 M492 270 H560" stroke="#9a9ca3" opacity=".6"/>
+  </g>
+  <!-- scores -->
+  <g font-family="Inter Tight,Arial,sans-serif" font-weight="800" text-anchor="middle">
+    <text x="170" y="364" font-size="30" fill="#16171a">9.2</text>
+    <text x="360" y="364" font-size="30" fill="#55585f">6.5</text>
+    <text x="550" y="364" font-size="30" fill="#9a9ca3">3.0</text>
+  </g>
+  <!-- reviewers' hand / stars row -->
+  <g transform="translate(170 420)" text-anchor="middle">
+    <circle r="30" fill="#16171a"/><path d="M-12 0 L-3 10 L14 -10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text y="62" font-size="21" font-weight="700" fill="#16171a">留下</text>
+  </g>
+  <g transform="translate(360 420)" text-anchor="middle">
+    <circle r="30" fill="#fff" stroke="#16171a" stroke-width="2.5"/><path d="M-12 0 H12" stroke="#16171a" stroke-width="4.5" stroke-linecap="round"/>
+    <text y="62" font-size="21" font-weight="700" fill="#55585f">修正</text>
+  </g>
+  <g transform="translate(550 420)" text-anchor="middle">
+    <circle r="30" fill="#fff" stroke="#9a9ca3" stroke-width="2.5"/><path d="M-10 -10 L10 10 M10 -10 L-10 10" stroke="#9a9ca3" stroke-width="4.5" stroke-linecap="round"/>
+    <text y="62" font-size="21" font-weight="700" fill="#9a9ca3">淘汰</text>
+  </g>
+  <!-- loop back: model learns -->
+  <path d="M170 500 C 170 560, 250 580, 330 580" fill="none" stroke="#16171a" stroke-width="2.5"/>
+  <path d="M320 570 L334 580 L320 590" fill="none" stroke="#16171a" stroke-width="2.5" stroke-linejoin="round"/>
+  <g transform="translate(340 540)">
+    <rect width="250" height="84" rx="42" class="fa" stroke="#16171a" stroke-width="2.5"/>
+    <text x="125" y="53" text-anchor="middle" font-size="26" font-weight="900" fill="#16171a">好用的助手</text>
+  </g>
+  <g fill="#16171a"><path d="M612 520 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/><path d="M640 560 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/></g>
+  <text x="250" y="680" font-size="18" fill="#55585f" text-anchor="middle">按人类喜好</text>
+  <text x="250" y="706" font-size="18" fill="#55585f" text-anchor="middle">不断修正</text>
+</svg>
