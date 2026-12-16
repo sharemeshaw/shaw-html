@@ -70,3 +70,7 @@ python3 scripts/build.py examples/skills/content.json -o 什么是Skills.html --
 - **单屏克制设计**：按 `1920×1080` 等比缩放铺满窗口，暖白底 `#FAFAF7` + 淡方格，不加 Logo、页脚、渐变阴影或动画。
 - **字体嵌入条件**：嵌入思源字体子集需要安装 `fonttools`（及 `brotli`），且本机已有思源黑体/宋体，或将字体文件放入 [`assets/fonts/`](assets/fonts/)；缺少时会自动退回在线字体或系统字体并在终端给出提示。
 - **完整规则与目录**：提炼细则、SVG 绘制规范与交付自检清单见 [`SKILL.md`](SKILL.md)、[`references/copywriting.md`](references/copywriting.md) 与 [`references/illustration.md`](references/illustration.md)；脚本源码在 [`scripts/build.py`](scripts/build.py)，页面模板在 [`assets/template.html`](assets/template.html)。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。
